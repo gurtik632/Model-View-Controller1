@@ -1,4 +1,4 @@
-package edu.zntu.myapplication;
+package edu.zntu.myapplication.model;
 
 public class Contact {
     private String name;

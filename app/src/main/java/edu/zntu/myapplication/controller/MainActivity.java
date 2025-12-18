@@ -1,4 +1,4 @@
-package edu.zntu.myapplication;
+package edu.zntu.myapplication.controller;
 
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -11,6 +11,9 @@ import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 import java.lang.reflect.Type;
 import java.util.ArrayList;
+
+import edu.zntu.myapplication.R;
+import edu.zntu.myapplication.model.Contact;
 
 public class MainActivity extends AppCompatActivity {
 

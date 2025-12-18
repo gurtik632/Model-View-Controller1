@@ -1,4 +1,4 @@
-package edu.zntu.myapplication;
+package edu.zntu.myapplication.controller;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -7,6 +7,9 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
+
+import edu.zntu.myapplication.R;
+import edu.zntu.myapplication.model.Contact;
 
 public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactViewHolder> {
 
